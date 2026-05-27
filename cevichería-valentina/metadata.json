@@ -1,0 +1,6 @@
+{
+  "name": "Cevichería Valentina",
+  "description": "Aplicación oficial de la Cevichería Valentina, con perfiles para clientes y administradores/meseros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
